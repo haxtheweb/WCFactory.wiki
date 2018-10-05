@@ -22,7 +22,7 @@ We want to make it drop dead easy to work with web components, end to end. To be
 
 - You run a company (`wcf start`) which is a wrapper to organize and manage your factories. Companies have builds, factories, storybooks and templates of how to build.
 - A factory (`wcf factory`) can produce a new factory which can produce elements and themes. Factories also come with storybook.js integration to automatically build a catalog of your factory.
-- An element is a single web component of any library you like. When adding an element (`wcf new`, from inside the factory) all tooling and documentation will be setup automatically.
+- An element is a single web component of any library you like. When adding an element (`wcf element`, from inside the factory) all tooling and documentation will be setup automatically.
 - The element will always be worked on in its src directory and requires a single point of entry, though additional elements and libraries (/libs) can be utilized, they just won't get the auto compiling functionality present in the primary element definition.
 - The factory can publish to npm (`yarn run build` + git changes saved + `lerna publish`) which will make it publicly available for anyone to use in their projects
 - The company can generate builds (`wcf build`), which are compiled for production usage
