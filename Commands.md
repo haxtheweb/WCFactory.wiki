@@ -12,7 +12,7 @@ cd myCompany
 wcf start
 
 # create your first factory
-wcf init
+wcf factory
 # enter the factory
 cd factories/myFactory
 
