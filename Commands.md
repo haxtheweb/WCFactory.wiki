@@ -21,7 +21,7 @@ yarn run storybook
 
 # make a new element
 cd myCompany/factories/myFactory
-wcf new
+wcf element
 # move into the element to work on it
 cd elements/cool-stuff
 # activate watch on /src directory, open browser window to doc sit
