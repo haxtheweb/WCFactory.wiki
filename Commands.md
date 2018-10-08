@@ -21,15 +21,13 @@ yarn run storybook
 
 # make a new element
 cd myCompany/factories/myFactory
-wcf element
+yarn run new
 # move into the element to work on it
 cd elements/cool-stuff
 # activate watch on /src directory, open browser window to doc sit
 yarn start
 # work on your element and make changes
 
-# build for packaging
-cd ../..
 # execute a build to ensure it's prepped for all umd, amd and es6
 yarn run build
 # add everything into version control
@@ -46,7 +44,6 @@ yarn run build-storybook
 cd ../../storybooks/myFactory
 
 # create a build for static publishing
-cd ../../
 wcf build
 # access the build
 cd builds/test-build
